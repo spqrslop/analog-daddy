@@ -2,16 +2,25 @@
 name: analog-daddy
 description: >
   Use when providing help and guidance for using `analog-daddy` python package.
-  (imports `analog_daddy`, installs `analog-daddy`). It provides composable
-  functions and classes for a variety of tasks to assist with analog integrated
-  circuit design.
+  (imports `analog_daddy`, installs `analog-daddy`). The package provides
+  composable functions and classes for tasks like data analytics using
+  polars, data summary displays using great-tables, xarray based N-dimensional
+  lookup tables, pydantic models for data validation, marimo notebooks for pair
+  programming
+  with AI agent. These general examples with slight
+  modifications should be able to assist engineers with tasks involved in
+  Analog integrated circuit design. Only use this when the user explicitly
+  mentions this package and not for any general
+  python/polars/great-tables/xarray/pydantic/marimo related tasks.
 license: MIT
 user-invocable: true
-disable-model-invocation: true
-compatibility: Requires uv, `analog-daddy[notebooks]` python package.
+compatibility: >
+    Requires uv on PATH and the `analog-daddy[notebooks]` python
+    package.
 metadata:
   author: Sid L
   docs: https://sid555.com/analog-daddy/
+  tags: [analog-design, circuit-design, electronics, gmid, hardware, python3]
 ---
 
 # analog-daddy
@@ -19,7 +28,7 @@ metadata:
 This package installs as `analog-daddy`, imports as `analog_daddy`.
 
 _Blocks_ or _components_ (often used interchangeably) in this document refer to
-`functions` or `classes` available as a part `analog-daddy` package.
+`functions` or `classes` available as part of the `analog-daddy` package.
 
 ## Directory structure
 
@@ -41,10 +50,11 @@ _Blocks_ or _components_ (often used interchangeably) in this document refer to
 
 ### Role of examples
 
-1. Copy examples into user's workspace before editing or running.
-2. This library provides reusable blocks as python functions, classes and
-   snippets.
-3. The instructions and examples on how to compose these blocks will be
+> [!IMPORTANT]
+> Copy examples into user's workspace before editing or running.
+
+1. This library provides reusable blocks as python functions and classes.
+2. The instructions and examples on how to compose these blocks will be
    available at three locations to be fetched in the following order.
     - Module, function, class docstrings.
     - `references/*.py` provides example code composing the blocks. The
