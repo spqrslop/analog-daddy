@@ -83,5 +83,6 @@ hooks = [
 repo = "https://github.com/rvben/rumdl-pre-commit"
 rev = "v0.4.2"  # rumdl version
 hooks = [
-  { id = "rumdl" },
+  { id = "rumdl-check" },
+  { id = "rumdl-fmt" },
 ]
