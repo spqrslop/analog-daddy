@@ -184,30 +184,21 @@ class Time(Quantity):
     """
     Time quantity with units of seconds.
 
-    Attributes
-    ----------
-    units : str, default="s"
-        Unit symbol.
-
     Examples
     --------
     >>> Time("1 ns")
     Time('1 ns')
     >>> Time(1e-9)
     Time('1 ns')
-    """
+    """  # noqa: DOC605
 
     units: str = "s"
+    """Unit symbol."""
 
 
 class Voltage(Quantity):
     """
     Voltage quantity with units of Volts.
-
-    Attributes
-    ----------
-    units : str, default="V"
-        Unit symbol.
 
     Examples
     --------
@@ -215,19 +206,15 @@ class Voltage(Quantity):
     Voltage('1 uV')
     >>> Voltage(1e-9)
     Voltage('1 nV')
-    """
+    """  # noqa: DOC605
 
     units: str = "V"
+    """Unit symbol."""
 
 
 class Current(Quantity):
     """
     Current quantity with units of Amperes.
-
-    Attributes
-    ----------
-    units : str, default="A"
-        Unit symbol.
 
     Examples
     --------
@@ -235,19 +222,15 @@ class Current(Quantity):
     Current('1 uA')
     >>> Current(1e-9)
     Current('1 nA')
-    """
+    """  # noqa: DOC605
 
     units: str = "A"
+    """Unit symbol."""
 
 
 class Power(Quantity):
     """
     Power quantity with units of Watts.
-
-    Attributes
-    ----------
-    units : str, default="W"
-        Unit symbol.
 
     Examples
     --------
@@ -255,19 +238,15 @@ class Power(Quantity):
     Power('12 mW')
     >>> Power(1e3)
     Power('1 kW')
-    """
+    """  # noqa: DOC605
 
     units: str = "W"
+    """Unit symbol."""
 
 
 class Resistance(Quantity):
     """
     Resistance quantity with units of Ohms/ohm/etc.
-
-    Attributes
-    ----------
-    units : str, default="Ohm"
-        Unit symbol.
 
     Examples
     --------
@@ -277,114 +256,91 @@ class Resistance(Quantity):
     Resistance('5 mOhm')
     >>> Resistance(50)
     Resistance('50 Ohm')
-    """
+    """  # noqa: DOC605
 
     units: str = "Ohm"
+    """Unit symbol."""
 
 
 class Capacitance(Quantity):
     """
     Capacitance quantity with units of Farads.
 
-    Attributes
-    ----------
-    units : str, default="F"
-        Unit symbol.
-
     Examples
     --------
     >>> Capacitance("5e-15 F")
     Capacitance('5 fF')
-    """
+    """  # noqa: DOC605
 
     units: str = "F"
+    """Unit symbol."""
 
 
 class Inductance(Quantity):
     """
     Inductance quantity with units of Henry.
 
-    Attributes
-    ----------
-    units : str, default="H"
-        Unit symbol.
-
     Examples
     --------
     >>> Inductance(5e-9)
     Inductance('5 nH')
-    """
+    """  # noqa: DOC605
 
     units: str = "H"
+    """Unit symbol."""
 
 
 class Temperature(Quantity):
     """
     Temperature quantity with units of Celsius.
 
-    Attributes
-    ----------
-    units : str, default="C"
-        Unit symbol.
-
     Examples
     --------
     >>> Temperature(25)
     Temperature('25 C')
-    """
+    """  # noqa: DOC605
 
     units: str = "C"
+    """Unit symbol."""
 
 
 class Frequency(Quantity):
     """
     Frequency quantity with units of Hertz.
 
-    Attributes
-    ----------
-    units : str, default="Hz"
-        Unit symbol.
-
     Examples
     --------
     >>> Frequency(5e9)
     Frequency('5 GHz')
-    """
+    """  # noqa: DOC605
 
     units: str = "Hz"
+    """Unit symbol."""
 
 
 class Length(Quantity):
     """
     Length quantity with units of meters.
 
-    Attributes
-    ----------
-    units : str, default="m"
-        Unit symbol.
-
     Examples
     --------
     >>> Length(5e-9)
     Length('5 nm')
-    """
+    """  # noqa: DOC605
 
     units: str = "m"
+    """Unit symbol."""
 
 
 class Width(Quantity):
     """
     Width quantity with units of meters.
 
-    Attributes
-    ----------
-    units : str, default="m"
-        Unit symbol.
-
     Examples
     --------
     >>> Width(5e-9)
     Width('5 nm')
-    """
+    """  # noqa: DOC605
 
     units: str = "m"
+    """Unit symbol."""

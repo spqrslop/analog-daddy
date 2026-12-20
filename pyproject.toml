@@ -103,7 +103,8 @@ token = false
 skip_update_check = true
 
 [tool.pydoclint]
-# issue #313 currently needs # noqa: DOC105
+# https://github.com/jsh9/pydoclint/issues/313 needs `# noqa: DOC105`
+# https://github.com/jsh9/pydoclint/issues/299 needs `# noqa: DOC605`
 style = "numpy"
 arg-type-hints-in-docstring = true
 arg-type-hints-in-signature = true
@@ -189,9 +190,11 @@ preview = true
 explicit-preview-rules = true
 # allows noqa for external rules.
 external = [
+  # https://github.com/jsh9/pydoclint/issues/313 needs `# noqa: DOC105`
   "DOC105",
   "DOC601",
   "DOC603",
+  # https://github.com/jsh9/pydoclint/issues/299 needs `# noqa: DOC605`
   "DOC605",
 ]
 

@@ -60,6 +60,7 @@ If you are proposing a feature:
 Ready to contribute? Here's how to set up `analog_daddy` for local development.
 
 1. Fork the `analog_daddy` repo on GitHub.
+
 2. Clone your fork locally:
 
    ```sh
@@ -80,6 +81,7 @@ Ready to contribute? Here's how to set up `analog_daddy` for local development.
    ```
 
    Now you can make your changes locally.
+
 5. When you're done making changes, check that your changes pass linting and the
    tests:
 
@@ -132,6 +134,7 @@ uv run pytest tests/
    ```
 
    Then write `CHANGELOG/<version>.md`. See previous entries for the format.
+
 2. **Commit:**
 
    ```bash
