@@ -48,7 +48,7 @@ analog_daddy = "analog_daddy.__main__:app"
 
 [project.optional-dependencies]
 notebooks = [
-  "marimo>=0.26.1",
+  "marimo>=0.26.1",  # marimo-pair is bundled above this.
   "marimo[lsp,mcp,recommended]",
   "wigglystuff",
 ]
@@ -80,7 +80,10 @@ lint = [
 ]
 # pydoclint has issues with cyclopts.
 lint_isolated = ["pydoclint"]
-testing = ["hypothesis", "pytest >= 9"]
+testing = [
+  "hypothesis",
+  "pytest >= 9",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.0,<0.14"]
