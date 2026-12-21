@@ -62,6 +62,7 @@ dependencies = [
 [package.optional-dependencies]
 notebooks = [
     { name = "marimo", extra = ["lsp", "mcp", "recommended"] },
+    { name = "marimo-lens" },
     { name = "wigglystuff" },
 ]
 
@@ -124,6 +125,7 @@ requires-dist = [
     { name = "great-tables" },
     { name = "marimo", marker = "extra == 'notebooks'", specifier = ">=0.26.1" },
     { name = "marimo", extras = ["lsp", "mcp", "recommended"], marker = "extra == 'notebooks'" },
+    { name = "marimo-lens", marker = "extra == 'notebooks'" },
     { name = "netcdf4" },
     { name = "plotly" },
     { name = "polars", specifier = ">=2" },

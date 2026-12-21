@@ -50,6 +50,7 @@ analog_daddy = "analog_daddy.__main__:app"
 notebooks = [
   "marimo>=0.26.1",  # marimo-pair is bundled above this.
   "marimo[lsp,mcp,recommended]",
+  "marimo-lens",
   "wigglystuff",
 ]
 
