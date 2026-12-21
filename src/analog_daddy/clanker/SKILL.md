@@ -20,7 +20,7 @@ compatibility: >
 metadata:
   author: Sid L
   docs: https://sid555.com/analog-daddy/
-  tags: [analog-design, circuit-design, electronics, gmid, hardware, python3]
+  tags: analog-design, circuit-design, electronics, gmid, hardware, python3
 ---
 
 # analog-daddy
