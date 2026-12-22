@@ -1,6 +1,6 @@
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, field_serializer
 
-from analog_daddy.units import Length, Voltage, Width
+from analog_daddy.units import Length, Temperature, Voltage, Width
 
 
 class DefaultConfig(BaseModel):
@@ -45,3 +45,52 @@ class DefaultConfig(BaseModel):
 
     voltage_step: Voltage = Voltage("20 mV")
     """Defaults for voltage sweeps. Reducing step size won't improve accuracy."""
+
+    @field_serializer("is_finfet")
+    def _ser_bool_netcdf(self, value, info):
+        """
+        Cast bool to int when serializing to netCDF4.
+
+        netCDF4 cannot store booleans as attributes. [Relevant xarray
+        issue](https://github.com/pydata/xarray/issues/1500)
+        """
+        if isinstance(info.context, dict):
+            netcdf: bool = info.context.get("netcdf", False)
+            if netcdf:
+                return int(value)
+        return value
+
+
+class LUTMetadata(DefaultConfig):
+    """
+    Metadata to be saved alongside the LUT.
+
+    Examples
+    --------
+    >>> conf = LUTMetadata(is_finfet=False)
+    >>> conf.corner
+    'tt'
+    >>> conf.temperature
+    Temperature('27 C')
+    >>> conf.model_dump(context={"quantity_format": "str"})["temperature"]
+    '27 C'
+    >>> conf.model_dump(context={"quantity_format": "str"})["is_finfet"]
+    False
+    >>> attrs = conf.model_dump(
+    ...     context={"quantity_format": "str", "netcdf": True}
+    ... )
+    >>> attrs["is_finfet"]
+    0
+    """  # noqa: DOC605
+
+    info: str = "NCSU Free PDK 45nm"
+    """Descriptive PDK name/information."""
+
+    temperature: Temperature = Temperature(27)
+    """Simulation temperature."""
+
+    corner: str = "tt"
+    """Process corner, e.g. tt, ss, ff."""
+
+    width: Width = Width("32 um")
+    """Transistor width used in the testbench."""
