@@ -5,12 +5,20 @@ Detailed usage documentation is available as
 
 > [!WARNING]
 > This is still a Work-in-progress.
+<!-- rumdl-disable MD033 -->
+<div class="grid cards" markdown>
 
 {% for nb in extra.notebooks %}
 
-- [{{ nb }}](notebook/{{ nb }}.html)
+- :material-notebook-outline:{ .lg .middle } **{{ nb }}**
+
+    ---
+
+    [:octicons-arrow-right-24: Open notebook](notebook/{{ nb }}.html)
 
 {% endfor %}
+</div>
+<!-- rumdl-enable MD033 -->
 
 ## Agent skills
 
