@@ -1,5 +1,4 @@
 name: CI QA flow.
-
 on:
   workflow_dispatch:
   # TODO: uncomment this later.
@@ -12,14 +11,11 @@ on:
   #     - synchronize
   #     - reopened
   #     - ready_for_review
-
 permissions:
   contents: read
-
 jobs:
   qa:
     name: Run QA.
-    runs-on: ubuntu-latest
     uses: sidm273/actions/.github/workflows/uv_run.yml@v0.1.2
     with:
       # Checkout defaults to the caller repository at its event ref/commit.
