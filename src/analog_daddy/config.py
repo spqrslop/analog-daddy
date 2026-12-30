@@ -60,6 +60,10 @@ class DefaultConfig(BaseModel):
                 return int(value)
         return value
 
+    def _display_(self):
+        """Display in marimo notebooks."""
+        return self.model_dump(context={"quantity_format": "str"})
+
 
 class LUTMetadata(DefaultConfig):
     """
