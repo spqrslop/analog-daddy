@@ -16,6 +16,7 @@ app = App()
 
 @app.default
 def build_docs(
+    artifacts_dir: Path,
     *,
     src: Path = Path("src/analog_daddy/clanker/references/notebook"),
     dest: Path = Path("docs/notebook"),
@@ -53,6 +54,7 @@ def build_docs(
         ["uv", "run", "--group", "docs", "zensical", "build", "--clean"],
         check=True,
     )
+    _ = artifacts_dir  # currently not used.
 
 
 if __name__ == "__main__":
